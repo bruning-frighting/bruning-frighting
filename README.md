@@ -1,73 +1,52 @@
+<div align="center">
+
 # KAiZ3n
 
-Information Security student focused on Security Operations, Incident Response, Digital Forensics, and Detection Engineering.
+**Information Security · DFIR · Detection Engineering · Malware Analysis**
 
-I use this profile to document practical security research, CTF write-ups, malware analysis notes, and defensive engineering projects. My current work is centered on turning endpoint, network, and system artifacts into clear investigation workflows and reliable detections.
+Turning endpoint, network, and system artifacts into reliable detections and clear investigation workflows.
 
-## Focus Areas
+[Technical Blog](https://bruning-frighting.github.io/KAiZ3nThong/) · [LinkedIn](https://www.linkedin.com/in/kaiz3n/) · [Email](mailto:thongtan967@gmail.com)
 
-- DFIR
-- Detection Engineering
-- Malware Analysis
-
-## Technical Stack
-
-**Host Based**
-
-Endpoint artifacts, process behavior, persistence, memory, registry, and file system evidence.
-
-Tools: Windows Event Logs, Sysmon, Volatility3, KAPE, Autopsy, DFIR-Orc, pypykatz.
-
-**Network Based**
-
-Traffic analysis, perimeter visibility, firewall events, IDS/IPS telemetry, and network segmentation.
-
-Tools: Wireshark, Suricata, NetworkMiner, Zeek concepts, Firewall, IDS, IPS.
-
-**SIEM**
-
-Log normalization, correlation logic, use-case design, alert tuning, and investigation workflows.
-
-Tools: Sigma, QRadar concepts, Splunk concepts, detection rules, Windows/Sysmon log pipelines.
-
-**EDR**
-
-Endpoint detection logic, telemetry review, triage, and response workflow design.
-
-Focus: process trees, command-line analysis, behavioral detections, and containment concepts.
-
-**Malware Analysis**
-
-Static and dynamic triage, reverse engineering, and IOC extraction.
-
-Tools: Ghidra, IDA, x64dbg, PEStudio, YARA.
-
-**Development**
-
-Automation and investigation tooling.
-
-Tools: Python, PowerShell, Bash, Go.
-
-## Current Direction
-
-- Building stronger detection logic for malware execution, persistence, and C2 traffic
-- Improving incident timelines from endpoint, memory, registry, and network evidence
-- Writing clearer technical reports from CTF and lab investigations
-- Studying SOC operations, SIEM tuning, and response playbooks
-
-## Selected Links
-
-- Blog: [KAiZ3nThong](https://bruning-frighting.github.io/KAiZ3nThong/)
-- LinkedIn: [KAiZ3n](https://www.linkedin.com/in/kaiz3n/)
-- Email: [thongtan967@gmail.com](mailto:thongtan967@gmail.com)
-
-## GitHub Activity
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=bruning-frighting&show_icons=true&theme=transparent&hide_border=true&hide_title=true" alt="GitHub activity summary" height="150">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bruning-frighting&layout=compact&theme=transparent&hide_border=true&hide_title=true" alt="Most used languages" height="150">
-</p>
+</div>
 
 ---
 
-Continuous improvement, practical investigation, and clear documentation.
+## Profile
+
+Information Security student with a defensive-security focus. I document practical research, CTF investigations, malware-analysis notes, and engineering projects built around evidence-driven analysis.
+
+My work currently centers on three areas:
+
+- **DFIR** — reconstructing incidents from endpoint, memory, registry, file-system, and network artifacts.
+- **Detection Engineering** — designing and tuning behavioral detections from host and network telemetry.
+- **Malware Analysis** — performing static and dynamic triage, reverse engineering, and IOC extraction.
+
+## Technical Stack
+
+| Domain | Capabilities and tooling |
+| --- | --- |
+| **Host-Based** | Windows Event Logs, Sysmon, Volatility 3, KAPE, Autopsy, DFIR-Orc, pypykatz; process, persistence, memory, registry, and file-system analysis. |
+| **Network-Based** | Wireshark, Suricata, NetworkMiner, and Zeek concepts; traffic analysis, firewall telemetry, IDS/IPS visibility, and network segmentation. |
+| **SIEM** | Sigma, QRadar and Splunk concepts; log normalization, correlation rules, use-case development, alert tuning, and investigation workflows. |
+| **EDR** | Process-tree and command-line analysis, behavioral detection, endpoint triage, containment, and response workflow design. |
+
+### Supporting Tools
+
+- **Malware analysis:** Ghidra, IDA, x64dbg, PEStudio, YARA
+- **Automation:** Python, PowerShell, Bash, Go
+
+## Current Direction
+
+- Developing detections for malware execution, persistence, and command-and-control activity.
+- Building incident timelines across endpoint, memory, registry, and network evidence.
+- Improving SOC investigation workflows, SIEM use cases, and response playbooks.
+- Publishing concise technical reports from research, labs, and CTF challenges.
+
+---
+
+<div align="center">
+
+<sub>Practical investigation · Reliable detection · Clear documentation</sub>
+
+</div>
