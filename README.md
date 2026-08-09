@@ -1,6 +1,6 @@
 #  Hi, I'm **KAiZ3n** 👋  
 
-🎓 **Third-year Information Security student** at [PTIT (Posts and Telecommunications Institute of Technology)](https://portal.ptit.edu.vn)  
+🎓 **Final-year Information Security student** at [PTIT (Posts and Telecommunications Institute of Technology)](https://portal.ptit.edu.vn)  
 💼 Aspiring **SOC / Incident Response Engineer**  
 ⚙️ Hands-on experience in **DFIR, Threat Hunting, Reverse Engineering, and Malware Analysis**  
 📍 Based in Vietnam 🇻🇳 | Open for internship opportunities in **SOC / Blue Team / DFIR**  
@@ -13,7 +13,7 @@ I have been sharpening my skills and knowledge through **domestic and internatio
 
 > “Continuous improvement is Kaizen — I apply it in security, learning, and life.”
 
-- Practicing malware analysis (Covenant C2, InfoStealer, Valyria, BlackLotus)
+- Practicing malware analysis (Covenant C2, InfoStealer)
 - Developing detection pipelines for **C2 traffic, persistence artifacts, and memory forensics**
 - Sharing research and notes at my [KAiZ3n Blog](https://hackmd.io/@kAiZ3n)
 - Always learning: Blue Team tactics, DFIR automation, and AI-assisted detection
@@ -44,11 +44,9 @@ I have been sharpening my skills and knowledge through **domestic and internatio
 
 ---
 
-##  CV & Contact
-
--  **[My CV (PDF)](https://github.com/bruning-frighting/bruning-frighting/blob/main/CV_LamTanThong.pdf)**  
+##  Contact
 -  Email: **thongtan967@gmail.com**  
--  LinkedIn: [Lam Tan Thong](https://www.linkedin.com/in/kaiz3n/)  
+-  LinkedIn: [KAiz3n](https://www.linkedin.com/in/kaiz3n/)  
 -  Blog: [kaiz3n.github.io](https://github.com/bruning-frighting/KAiZ3nThong)  
 -  Motto: *“Learn deeply, automate wisely, defend quietly.”*
 
