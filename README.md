@@ -6,23 +6,20 @@ I use this profile to document practical security research, CTF write-ups, malwa
 
 ## Focus Areas
 
-- Digital forensics and incident response
-- Malware triage and reverse engineering
-- Threat hunting and detection engineering
-- Windows internals, logs, persistence, and memory artifacts
-- Network traffic analysis and C2 behavior
-- CTF write-ups with reproducible technical reasoning
+- DFIR
+- Detection Engineering
+- Malware Analysis
 
 ## Technical Stack
 
-| Area | Tools and Technologies |
+| Category | Focus | Tools and Technologies |
 | --- | --- |
-| DFIR | Volatility3, KAPE, Autopsy, DFIR-Orc, pypykatz |
-| Network Analysis | Wireshark, Suricata, NetworkMiner, Zeek concepts |
-| Malware Analysis | Ghidra, IDA, x64dbg, PEStudio, YARA |
-| Detection | Sigma, Sysmon, Windows Event Logs, SIEM use-case design |
-| Development | Python, PowerShell, Bash, Go |
-| Environment | Windows, Ubuntu Server, WSL2, VMware Workstation |
+| Host Based | Endpoint artifacts, process behavior, persistence, memory, registry, and file system evidence | Windows Event Logs, Sysmon, Volatility3, KAPE, Autopsy, DFIR-Orc, pypykatz |
+| Network Based | Traffic analysis, perimeter visibility, segmentation, IDS/IPS telemetry, and firewall events | Wireshark, Suricata, NetworkMiner, Zeek concepts, Firewall, IDS, IPS |
+| SIEM | Log normalization, correlation logic, use-case design, alert tuning, and investigation workflows | Sigma, QRadar concepts, Splunk concepts, detection rules, Windows/Sysmon log pipelines |
+| EDR | Endpoint detection logic, telemetry review, triage, and response workflow design | Process trees, command-line analysis, behavioral detections, containment concepts |
+| Malware Analysis | Static and dynamic triage, reverse engineering, and IOC extraction | Ghidra, IDA, x64dbg, PEStudio, YARA |
+| Development | Automation and investigation tooling | Python, PowerShell, Bash, Go |
 
 ## Current Direction
 
