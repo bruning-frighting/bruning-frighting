@@ -12,14 +12,41 @@ I use this profile to document practical security research, CTF write-ups, malwa
 
 ## Technical Stack
 
-| Category | Focus | Tools and Technologies |
-| --- | --- |
-| Host Based | Endpoint artifacts, process behavior, persistence, memory, registry, and file system evidence | Windows Event Logs, Sysmon, Volatility3, KAPE, Autopsy, DFIR-Orc, pypykatz |
-| Network Based | Traffic analysis, perimeter visibility, segmentation, IDS/IPS telemetry, and firewall events | Wireshark, Suricata, NetworkMiner, Zeek concepts, Firewall, IDS, IPS |
-| SIEM | Log normalization, correlation logic, use-case design, alert tuning, and investigation workflows | Sigma, QRadar concepts, Splunk concepts, detection rules, Windows/Sysmon log pipelines |
-| EDR | Endpoint detection logic, telemetry review, triage, and response workflow design | Process trees, command-line analysis, behavioral detections, containment concepts |
-| Malware Analysis | Static and dynamic triage, reverse engineering, and IOC extraction | Ghidra, IDA, x64dbg, PEStudio, YARA |
-| Development | Automation and investigation tooling | Python, PowerShell, Bash, Go |
+**Host Based**
+
+Endpoint artifacts, process behavior, persistence, memory, registry, and file system evidence.
+
+Tools: Windows Event Logs, Sysmon, Volatility3, KAPE, Autopsy, DFIR-Orc, pypykatz.
+
+**Network Based**
+
+Traffic analysis, perimeter visibility, firewall events, IDS/IPS telemetry, and network segmentation.
+
+Tools: Wireshark, Suricata, NetworkMiner, Zeek concepts, Firewall, IDS, IPS.
+
+**SIEM**
+
+Log normalization, correlation logic, use-case design, alert tuning, and investigation workflows.
+
+Tools: Sigma, QRadar concepts, Splunk concepts, detection rules, Windows/Sysmon log pipelines.
+
+**EDR**
+
+Endpoint detection logic, telemetry review, triage, and response workflow design.
+
+Focus: process trees, command-line analysis, behavioral detections, and containment concepts.
+
+**Malware Analysis**
+
+Static and dynamic triage, reverse engineering, and IOC extraction.
+
+Tools: Ghidra, IDA, x64dbg, PEStudio, YARA.
+
+**Development**
+
+Automation and investigation tooling.
+
+Tools: Python, PowerShell, Bash, Go.
 
 ## Current Direction
 
