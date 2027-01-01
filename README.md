@@ -16,7 +16,7 @@ Turning endpoint, network, and system artifacts into reliable detections and cle
 
 Information Security student with a defensive-security background, now focusing on Red Team Operations and Malware Research. I document practical research, CTF investigations, malware-analysis notes, and engineering projects built around evidence-driven analysis — including stealthy malware techniques researched against production security stacks such as Elastic Defend, within authorized lab and engagement environments.
 
-My work currently interested on four areas:
+My work currently interested in four areas:
 
 - **Red Team Operations** — researching and operating end-to-end Cyber Kill Chain engagements within authorized, client-approved scope — initial foothold, pre-positioning, and lateral expansion — to realistically assess an organization's detection and response capability.
 - **Malware Development** — building and weaponizing payloads in authorized lab environments to study EDR/SIEM evasion techniques, directly informing detection logic and telemetry-gap analysis.
