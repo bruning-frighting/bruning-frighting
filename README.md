@@ -26,15 +26,18 @@ My work currently centers on three areas:
 
 | Domain | Capabilities and tooling |
 | --- | --- |
-| **Host-Based** | Windows Event Logs, Sysmon, Volatility 3, KAPE, Autopsy, Sysinternals toolkit, Eric Zimmerman toolkits; process, persistence, memory, registry, and file-system analysis. |
-| **Network-Based** | Wireshark, Suricata, NetworkMiner, and Zeek concepts; traffic analysis, firewall telemetry, IDS/IPS visibility, and network segmentation. |
+| **Host-Based** | Log analysis and endpoint telemetry — registry, memory, file-system, network, and user identity activity. |
+| **Network-Based** | Network traffic analysis and visibility/segmentation assessment; tooling across event-driven NSM (Zeek), signature-based IDS/IPS (Suricata), WAF/NGFW-DPI (ModSecurity), and Layer 3/4 firewall telemetry. |
 | **SIEM** | Sigma, QRadar and Splunk concepts; log normalization, correlation rules, use-case development, alert tuning, and investigation workflows. |
-| **EDR** | Process-tree and command-line analysis, behavioral detection, endpoint triage, containment. ETW Infrastructure, Call Stack Tracing, Filesystem Minifilter, Kernel CallBacks, Syscall Hooks, Memory Scanning |
+| **EDR** | Process-tree and command-line analysis, behavioral detection, endpoint triage, containment. ETW infrastructure, call stack tracing, filesystem minifilter, kernel callbacks, syscall hooks, memory scanning. |
+| **MITRE ATT&CK** | In-depth ATT&CK matrix knowledge applied to Red Team–Detection pairing across kill chains. Researches techniques/sub-techniques to build attack–detection use cases and assess bypass/evasion potential. |
+| **APT Profiling** | Mapping documented campaigns to ATT&CK techniques to surface monitoring, correlation, and detection-validation opportunities. Reviewed reporting on groups such as Volt Typhoon, Blue Mockingbird, and MuddyWater. |
 
 ### Supporting Tools
 
-- **Malware analysis:** Ghidra, IDA, x64dbg, PEStudio, YARA
-- **Malware Development:** IDA, WinDBG, C/C++, WinAPI, MASM, x32dbg, x64dbg, C2: Havoc, Sliver, Adaptix, meterpreter.
+- **DFIR:** Sysinternals Suite, Eric Zimmerman tools, Volatility, FTK Imager, Autopsy, Wireshark/tshark/tcpdump, FakeNet-NG
+- **Malware analysis:** Ghidra, IDA, x64dbg, PEStudio, YARA, FLARE-VM
+- **Malware development:** IDA, WinDbg, C/C++, WinAPI, MASM, x32dbg, x64dbg; C2: Havoc, Sliver, Adaptix, Meterpreter
 - **Automation:** Python, PowerShell, Bash, Go
 
 ## Current Direction
