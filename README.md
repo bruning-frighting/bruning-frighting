@@ -29,11 +29,12 @@ My work currently centers on three areas:
 | **Host-Based** | Windows Event Logs, Sysmon, Volatility 3, KAPE, Autopsy, DFIR-Orc, pypykatz; process, persistence, memory, registry, and file-system analysis. |
 | **Network-Based** | Wireshark, Suricata, NetworkMiner, and Zeek concepts; traffic analysis, firewall telemetry, IDS/IPS visibility, and network segmentation. |
 | **SIEM** | Sigma, QRadar and Splunk concepts; log normalization, correlation rules, use-case development, alert tuning, and investigation workflows. |
-| **EDR** | Process-tree and command-line analysis, behavioral detection, endpoint triage, containment, and response workflow design. |
+| **EDR** | Process-tree and command-line analysis, behavioral detection, endpoint triage, containment. ETW Infrastructure, Call Stack Tracing, Filesystem Minifilter, Kernel CallBacks, Syscall Hooks, Memory Scanning |
 
 ### Supporting Tools
 
 - **Malware analysis:** Ghidra, IDA, x64dbg, PEStudio, YARA
+- **Malware Development:** IDA, WinDBG, C/C++, WinAPI, MASM, x32dbg, x64dbg
 - **Automation:** Python, PowerShell, Bash, Go
 
 ## Current Direction
