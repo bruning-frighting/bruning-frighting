@@ -16,11 +16,12 @@ Turning endpoint, network, and system artifacts into reliable detections and cle
 
 Information Security student with a defensive-security focus. I document practical research, CTF investigations, malware-analysis notes, and engineering projects built around evidence-driven analysis.
 
-My work currently centers on three areas:
+My work currently centers on four areas:
 
 - **DFIR** — reconstructing incidents from endpoint, memory, registry, file-system, and network artifacts.
 - **Detection Engineering** — designing and tuning behavioral detections from host and network telemetry.
 - **Malware Analysis** — performing static and dynamic triage, reverse engineering, and IOC extraction.
+- **Malware Development** — building and weaponizing payloads in authorized lab environments to study EDR/SIEM evasion techniques, directly informing detection logic and telemetry-gap analysis.
 
 ## Technical Stack
 
@@ -28,9 +29,9 @@ My work currently centers on three areas:
 | --- | --- |
 | **Host-Based** | Log analysis and endpoint telemetry — registry, memory, file-system, network, and user identity activity. |
 | **Network-Based** | Network traffic analysis and visibility/segmentation assessment; tooling across event-driven NSM (Zeek), signature-based IDS/IPS (Suricata), WAF/NGFW-DPI (ModSecurity), and Layer 3/4 firewall telemetry. |
-| **SIEM** | ELKStack, QRadar and Splunk Detection Operation; log normalization, correlation rules, use-case development, alert tuning, and investigation workflows. |
+| **SIEM** | ELK Stack, QRadar, and Splunk detection operations; log normalization, correlation rules, use-case development, alert tuning, and investigation workflows. |
 | **EDR** | Process-tree and command-line analysis, behavioral detection, endpoint triage, containment. ETW infrastructure, call stack tracing, filesystem minifilter, kernel callbacks, syscall hooks, memory scanning. |
-| **MITRE ATT&CK** | In-depth ATT&CK matrix knowledge applied to Red Team–Detection pairing across kill chains. Researches techniques/sub-techniques to build attack–detection use cases and assess bypass/evasion potential. |
+| **MITRE ATT&CK** | In-depth ATT&CK TTP matrix knowledge applied to Red Team–Detection pairing across kill chains. Researches techniques/sub-techniques to build attack–detection use cases and assess evasion potential. |
 | **APT Profiling** | Mapping documented campaigns to ATT&CK techniques to surface monitoring, correlation, and detection-validation opportunities. |
 
 ### Supporting Tools
