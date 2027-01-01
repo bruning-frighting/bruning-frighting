@@ -28,9 +28,8 @@ My work currently centers on three areas:
 | --- | --- |
 | **Host-Based** | Log analysis and endpoint telemetry — registry, memory, file-system, network, and user identity activity. |
 | **Network-Based** | Network traffic analysis and visibility/segmentation assessment; tooling across event-driven NSM (Zeek), signature-based IDS/IPS (Suricata), WAF/NGFW-DPI (ModSecurity), and Layer 3/4 firewall telemetry. |
-| **SIEM** | Sigma, QRadar and Splunk concepts; log normalization, correlation rules, use-case development, alert tuning, and investigation workflows. |
-| **EDR** | Process-tree and command-line analysis, behavioral detection, endpoint triage, containment. 
-ETW infrastructure, call stack tracing, filesystem minifilter, kernel callbacks, syscall hooks, memory scanning. |
+| **SIEM** | ELKStack, QRadar and Splunk Detection Operation; log normalization, correlation rules, use-case development, alert tuning, and investigation workflows. |
+| **EDR** | Process-tree and command-line analysis, behavioral detection, endpoint triage, containment. ETW infrastructure, call stack tracing, filesystem minifilter, kernel callbacks, syscall hooks, memory scanning. |
 | **MITRE ATT&CK** | In-depth ATT&CK matrix knowledge applied to Red Team–Detection pairing across kill chains. Researches techniques/sub-techniques to build attack–detection use cases and assess bypass/evasion potential. |
 | **APT Profiling** | Mapping documented campaigns to ATT&CK techniques to surface monitoring, correlation, and detection-validation opportunities. |
 
