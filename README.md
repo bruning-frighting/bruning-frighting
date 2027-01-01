@@ -18,7 +18,7 @@ Information Security student with a defensive-security background, now focusing 
 
 My work currently interested in four areas:
 
-- **Red Team Operations** — researching and operating end-to-end Cyber Kill Chain engagements within authorized, client-approved scope — initial foothold, pre-positioning, and lateral expansion — to realistically assess an organization's detection and response capability.
+- **Red Team Operations** — researching and operating end-to-end Cyber Kill Chain engagements within authorized, client-approved scope — initial foothold then lateral - privilege expansion — to realistically assess an organization's detection and response capability.
 - **Malware Development** — building and weaponizing payloads in authorized lab environments to study EDR/SIEM evasion techniques, directly informing detection logic and telemetry-gap analysis.
 - **DFIR** — reconstructing incidents from endpoint, memory, registry, file-system, and network artifacts.
 - **Detection Engineering** — designing and tuning behavioral detections from host and network telemetry.
