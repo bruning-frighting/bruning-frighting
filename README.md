@@ -14,20 +14,20 @@ Turning endpoint, network, and system artifacts into reliable detections and cle
 
 ## Profile
 
-Information Security student with a defensive-security background, now focusing on Red Team Operations and Malware Research. I document practical research, CTF investigations, malware-analysis notes, and engineering projects built around evidence-driven analysis — including stealthy malware techniques researched against production security stacks such as Elastic Defend, within authorized lab and engagement environments.
+Information Security student with a defensive-security background, now focusing on Red Team Operations and Malware Research. I document practical research, CTF investigations, malware-analysis notes, and engineering projects built around evidence-driven analysis - including stealthy malware techniques researched against production security stacks such as Elastic Defend, within authorized lab and engagement environments.
 
 My work currently interested in four areas:
 
-- **Red Team Operations** — researching and operating end-to-end Cyber Kill Chain engagements within authorized, client-approved scope — initial foothold then lateral - privilege expansion — to realistically assess an organization's detection and response capability.
-- **Malware Development** — building and weaponizing payloads in authorized lab environments to study EDR/SIEM evasion techniques, directly informing detection logic and telemetry-gap analysis.
-- **DFIR** — reconstructing incidents from endpoint, memory, registry, file-system, and network artifacts.
-- **Detection Engineering** — designing and tuning behavioral detections from host and network telemetry.
+- **Red Team Operations**: researching and operating end-to-end Cyber Kill Chain engagements within authorized, client-approved scope - initial foothold then lateral - privilege expansion - to realistically assess an organization's detection and response capability.
+- **Malware Development**: building and weaponizing payloads in authorized lab environments to study EDR/SIEM evasion techniques, directly informing detection logic and telemetry-gap analysis.
+- **DFIR** - reconstructing incidents from endpoint, memory, registry, file-system, and network artifacts.
+- **Detection Engineering**: designing and tuning behavioral detections from host and network telemetry.
 
 ## Technical Stack
 
 | Domain | Capabilities and tooling |
 | --- | --- |
-| **Host-Based** | Log analysis and endpoint telemetry — process & thread, image-load, registry, memory, file-system, network, and user identity activity. |
+| **Host-Based** | Log analysis and endpoint telemetry - process & thread, image-load, registry, memory, file-system, network, and user identity activity. |
 | **Network-Based** | Network traffic analysis and visibility/segmentation assessment; tooling across event-driven NSM (Zeek), signature-based IDS/IPS (Suricata), WAF/NGFW-DPI (ModSecurity), and Layer 3/4 firewall telemetry. |
 | **SIEM** | ELK Stack, QRadar, and Splunk detection operations; log normalization, correlation rules, use-case development, alert tuning, and investigation workflows. |
 | **EDR** | Process-tree and command-line analysis, behavioral detection, endpoint triage, containment. ETW infrastructure, call stack tracing, filesystem minifilter and network filter drivers (WFP), process/thread creation, object callbacks (ObRegisterCallbacks), image load and registry kernel callbacks, user-land syscall-stub hooks, memory scanning. |
